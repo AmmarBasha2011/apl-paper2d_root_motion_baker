@@ -1,20 +1,20 @@
 {
-  "name": "paper2d_root_motion_baker",
-  "package": "paper2d-root-motion-baker",
-  "version": "1.0.0",
-  "title": "مكتبة paper2d_root_motion_baker — مكتبة paper2d_root_motion_baker للغة APL للغة APL",
-  "description": "مكتبة paper2d_root_motion_baker للغة APL. كلمات عربية للغة APL تلف حزمة paper2d_root_motion_baker.",
-  "entry": "paper2d_root_motion_baker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "paper2d-root-motion-baker"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "paper2d_root_motion_baker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-paper2d_root_motion_baker"
+ "name": "paper2d_root_motion_baker",
+ "package": "paper2d-root-motion-baker",
+ "version": "1.0.0",
+ "title": "مكتبة paper2d_root_motion_baker للغة APL",
+ "description": "مكتبة paper2d_root_motion_baker للغة APL. كلمات عربية للغة APL تلف حزمة paper2d_root_motion_baker.",
+ "entry": "paper2d_root_motion_baker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "paper2d-root-motion-baker"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "paper2d_root_motion_baker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-paper2d_root_motion_baker"
 }
