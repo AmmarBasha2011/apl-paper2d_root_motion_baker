@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة paper2d_root_motion_baker للغة APL
 
 مكتبة paper2d_root_motion_baker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `paper2d_root_motion_baker`.
